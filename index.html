@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заявка № 853933 — кабинет покупателя</title>
+<meta name="claude:search" content="Прототип кабинета покупателя стройматериалов: страница заявки с этапами обработки, статусом оплаты, спецификацией «ваша позиция → подобранный товар» и скачиванием счёта. Покупатель видит, что делать дальше: ждать, ответить менеджеру или оплатить. Переключатель демо-состояний сверху. Серый фон, белые панели и оранжевый акцент, как у канализационных ПВХ-труб.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Onest:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<nav class="demo" aria-label="Демо-состояния заявки">
+  <div class="wrap demo-in">
+    <span class="demo-label">Демо</span>
+    <div class="demo-list scroll" id="demo-list"></div>
+  </div>
+</nav>
+<header class="bar">
+  <div class="wrap bar-in" id="bar"></div>
+</header>
+<main id="app" aria-live="polite">
+  <p class="wrap loading">Загружаем заявку…</p>
+</main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
